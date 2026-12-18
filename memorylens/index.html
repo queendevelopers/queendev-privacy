@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MemoryLens — Privacy Policy</title>
+<style>
+  :root { --ink:#141a26; --dim:#5a6375; --accent:#b8650f; --line:#e8e4dc; --bg:#fcfbf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:40px 22px 80px; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .mark { width:36px; height:36px; border-radius:50%; background:radial-gradient(circle at 50% 50%,#0B1220 0 34%,#F5B544 35% 62%,#E08A1E 63%); box-shadow:0 2px 10px rgba(224,138,30,.35); }
+  h1 { font-size:30px; margin:14px 0 2px; letter-spacing:-.01em; }
+  h2 { font-size:19px; margin:32px 0 8px; }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  .updated { color:var(--dim); font-size:14px; margin:0 0 10px; }
+  p, li { color:#263044; }
+  a { color:var(--accent); }
+  ul { padding-left:22px; }
+  li { margin:4px 0; }
+  .lead { background:#fff7ea; border:1px solid #f3dfbd; border-radius:12px; padding:14px 18px; margin-top:18px; }
+  .lead ul { margin:8px 0 0; }
+  code { background:#f1eee8; padding:1px 6px; border-radius:5px; font-size:14px; }
+  footer { color:var(--dim); font-size:14px; margin-top:40px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="mark"></span><strong>MemoryLens</strong></div>
+  <h1>Privacy Policy</h1>
+<p class="updated">Last updated: 18 December 2026</p>
+<p>This policy explains how <strong>MemoryLens</strong> (package <code>com.queendevelopers.memorylens</code>), made by <strong>Queen Developers</strong>, handles information. The short version: MemoryLens looks at your photos only on your phone, keeps what it learns on your phone, and has no way to send anything anywhere.</p>
+<div class="lead"><strong>In short</strong>
+<ul>
+<li>We collect no personal data. MemoryLens has no account, no ads, no analytics and no crash reporting.
+<li>Your photos are never uploaded. MemoryLens does not even have the Android <strong>Internet</strong> permission, so it cannot connect to any server, ours or anyone else's.
+<li>Everything MemoryLens learns about your photos (the "index") is stored privately on your phone and can be deleted at any time.
+</ul></div>
+<h2>What MemoryLens reads, and why</h2>
+<p>With your permission, MemoryLens reads the photos in your device gallery and their metadata:</p>
+<ul>
+<li><strong>Photo content.</strong> On-device AI models describe what is in each photo: objects and scenes, text that appears in the photo, and how many faces there are (not who they are).
+<li><strong>Capture date and time, image size, file name.</strong> Used for searching by date, the timeline and memories.
+<li><strong>Location saved in the photo (GPS), if present.</strong> Requested through Android's "media location" permission. Coordinates are turned into a town and country name using an offline place list stored inside the app (GeoNames, CC BY 4.0). Photos without GPS are never given a place by guesswork.
+</ul>
+<h3>The AI that runs on your phone</h3>
+<ul>
+<li><strong>Google ML Kit</strong> on-device models (image labelling, text recognition, face detection). The models are built into the app and run entirely on your phone.
+<li><strong>Gemini Nano</strong>, Google's on-device model, on phones that support it (through Android's AICore system service). When it is installed, MemoryLens asks Gemini Nano to understand search words it does not already know, and, if you turn on "Caption photos with Gemini Nano", to describe your photos. This processing also happens on your phone. Whether Gemini Nano is available, and downloading its model, is handled by Android itself, not by MemoryLens; Google's terms for Android and AICore apply to that system service.
+<li>Face detection only finds and counts faces. MemoryLens does <strong>not</strong> recognise faces or create face templates. People are named only by you, and only when you choose to.
+</ul>
+<h2>What MemoryLens stores</h2>
+<p>All of it stays inside the app's private storage on your phone:</p>
+<ul>
+<li>the photo index (labels, recognised text, captions, colours, place names, similarity fingerprints);
+<li>names of people and pets that you enter, and which photos you tagged;
+<li>your favourites, hidden memories, collections, corrections and recent searches;
+<li>small thumbnails used while analysing photos (temporary).
+</ul>
+<p>MemoryLens never changes, moves or deletes your photos.</p>
+<h2>Sharing</h2>
+<p>We do not share, sell or transfer any data. There is no data to share: nothing leaves your phone through MemoryLens.</p>
+<h2>Your choices and deleting data</h2>
+<ul>
+<li><strong>Settings &amp; privacy → Delete all index data</strong> removes everything MemoryLens has stored. Your photos are not touched.
+<li><strong>Settings &amp; privacy → Clear search history</strong> removes recent searches.
+<li>Uninstalling the app removes all of its data.
+<li>You can withdraw photo access at any time in Android Settings → Apps → MemoryLens → Permissions.
+</ul>
+<h2>Children</h2>
+<p>MemoryLens is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date.</p>
+<h2>Contact</h2>
+<p>Queen Developers — <a href="mailto:codezeninfotech@gmail.com">codezeninfotech@gmail.com</a></p>
+  <footer>MemoryLens by Queen Developers · <a href="../">All Queen Developers privacy policies</a></footer>
+</div>
+</body>
+</html>
